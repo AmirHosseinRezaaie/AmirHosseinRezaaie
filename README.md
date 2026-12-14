@@ -54,6 +54,8 @@
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
 <!-- <img align="right" src="https://github.com/user-attachments/assets/4b2e233b-d247-4076-9850-17e16f9a6862" width="300"/> -->
 
+<br/><br/>
+
 ### Backend Development & Databases
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,mysql" />
