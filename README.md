@@ -26,7 +26,7 @@
 
 - 🎓 &nbsp; Student of Iran University of Science and Technology
 - 💼 &nbsp; Working as a Front-End developer
-- 🌱 &nbsp; Learning Datastracture
+- 🌱 &nbsp; Learning Algoritm
 - 😉 &nbsp; Coding And Drinking Coffee Are My Hobby :))
 
 <br/>
@@ -85,7 +85,7 @@
   
 --> 
 
-<h2>📞 &nbsp; Connct Me </h2>
+<h2>📞 &nbsp; Connect Me </h2>
 
 <p align="center">
   <a href="https://instagram.com/amir_hosein122333"> 
