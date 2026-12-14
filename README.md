@@ -6,7 +6,7 @@
 
 <h2 align="center">سلام من امیرحسین رضایی هستم.</h2>
 <p align="center">
-برنامه‌نویس قرائت اند - دانشجوی رشته مهندسی کامپیوتر و عاشق دنیای صفر و یک.
+برنامه‌نویس نرم افزار - دانشجوی رشته مهندسی کامپیوتر و عاشق دنیای صفر و یک.
 </p>
 
 ## ابزارهایی که استفاده می‌کنم
@@ -20,35 +20,52 @@
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 -->
 
-<h2>Hi There! I'm Amirhossein Rezaaie 🖐</h2>
+<h2>
+  Hi There! I'm Amirhossein Rezaaie
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed.png"
+       alt="Waving Hand" width="30" height="30" />
+</h2>
 
-<h3>👨‍💻 &nbsp; About Me</h3>
+<!-- About Me -->
+<h3>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png"
+       alt="Man Technologist" width="28" height="28" />
+  &nbsp; About Me
+</h3>
 
-- 🎓 &nbsp; Student of Iran University of Science and Technology
-- 💼 &nbsp; Working as a Front-End developer
-- 🌱 &nbsp; Learning Algoritm
-- 😉 &nbsp; Coding And Drinking Coffee Are My Hobby :))
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" width="20" height="20" alt="Graduation Cap" /> &nbsp; Student of Iran University of Science and Technology
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="20" height="20" alt="Briefcase" /> &nbsp; Working as a Full Stack Developer
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="20" height="20" alt="Seedling" /> &nbsp; Learning Algorithms
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Winking%20Face.png" width="20" height="20" alt="Winking Face" /> &nbsp; Coding and Drinking Coffee Are My Hobbies!
 
 <br/>
 
-## 🛠 Tech Stack & Skills
+<!-- Tech Stack -->
+<h2>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png"
+       alt="Hammer and Wrench" width="30" height="30" />
+  &nbsp; Tech Stack & Skills
+</h2>
 
-### Languages
-<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,ts,&perline=8"/>
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
+<!-- <img align="right" src="https://github.com/user-attachments/assets/4b2e233b-d247-4076-9850-17e16f9a6862" width="300"/> -->
 
-### Frontend & UI
-<img src="https://skillicons.dev/icons?i=js,html,css,bootstrap,figma,&perline=8"/>
+### Backend Development & Databases
 
-### Tools & Others
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,matlab,sqlite,mysql,&perline=8"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,mysql" />
+
+### Tools & Development Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma" />
 
 <!--
 ### Backend & Databases
 <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,mongodb,postgres,mysql,&perline=8" />
 -->
-
 
 <br/>
 
@@ -85,15 +102,27 @@
   
 --> 
 
-<h2>📞 &nbsp; Connect Me </h2>
+<!-- Contact -->
+<h2>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telephone%20Receiver.png"
+       alt="Telephone Receiver" width="30" height="30" />
+  &nbsp; Connect Me
+</h2>
 
 <p align="center">
   <a href="https://instagram.com/amir_hosein122333"> 
+    <img width=50px src="https://user-images.githubusercontent.com/74038190/235294013-a33e5c43-a01c-43f6-b44d-a406d8b4ab75.gif">
+  </a>
+<!-- <p align="center">
+  <a href="https://instagram.com/amir_hosein122333"> 
     <img width=50px src="https://github.com/AmirHosseinRezaaie/AmirHosseinRezaaie/blob/main/icons8-instagram-logo-96.png?raw=true">
-  </a>
+  </a> -->
   <a href="https://www.linkedin.com/in/amirhoseinrezaaie?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"> 
-    <img width=50px src="https://github.com/AmirHosseinRezaaie/AmirHosseinRezaaie/blob/main/icons8-linkedin-96.png?raw=true" >
+    <img width=50px src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" >
   </a>
+  <!-- <a href="https://www.linkedin.com/in/amirhoseinrezaaie?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"> 
+    <img width=50px src="https://github.com/AmirHosseinRezaaie/AmirHosseinRezaaie/blob/main/icons8-linkedin-96.png?raw=true" >
+  </a> -->
   <a href="https://t.me/amirhossein122333"> 
     <img width=50px src="https://github.com/AmirHosseinRezaaie/AmirHosseinRezaaie/blob/main/icons8-telegram-96.png?raw=true">
   </a>
@@ -109,8 +138,12 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AmirHosseinRezaaie&layout=compact&theme=tokyonight&hide_border=true)
 -->
+
+<div align="center">
+  
 ![Amir's GitHub Stats](https://awesome-github-stats.azurewebsites.net/user-stats/AmirHosseinRezaaie?theme=tokyonight)
 
+</div>
  
 <!--
 ### 💻 Languages
